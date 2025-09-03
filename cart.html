@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Корзина — OnTaste</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fffaf4;
+            color: #333;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #8b4513;
+        }
+
+        .cart-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .cart-item {
+            border: 1px solid #ddd;
+            padding: 20px;
+            width: 250px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        img {
+            width: 200px;
+            border-radius: 8px;
+        }
+
+        .total {
+            font-size: 20px;
+            margin: 20px 0;
+            color: #5c4033;
+        }
+
+        .time-picker {
+            padding: 12px;
+            font-size: 16px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            background-color: #f4f4f4;
+            width: 250px;
+            cursor: pointer;
+        }
+
+        .time-picker:hover {
+            background-color: #e8e8e8;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #d2691e;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #a0522d;
+        }
+
+        .nav-buttons {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ваша корзина</h1>
+
+    <div class="cart-container">
+        <div class="cart-item">
+            <img src="images/cappuccino.jpg" alt="Капучино">
+            <h2>Капучино</h2>
+            <p>Количество: 2</p>
+            <p>Цена: 300 ₽</p>
+        </div>
+
+        <div class="cart-item">
+            <img src="images/sandwich.jpg" alt="Сэндвич">
+            <h2>Сэндвич</h2>
+            <p>Количество: 1</p>
+            <p>Цена: 220 ₽</p>
+        </div>
+    </div>
+
+    <p class="total"><strong>Итого: 520 ₽</strong></p>
+
+    <label for="pickup">Выберите время самовывоза:</label><br>
+    <input class="time-picker" type="time" id="pickup"><br><br>
+
+    <button>Оформить заказ</button>
+
+    <div class="nav-buttons">
+        <a href="menu.html"><button>Вернуться в меню</button></a>
+    </div>
+</body>
+</html>
